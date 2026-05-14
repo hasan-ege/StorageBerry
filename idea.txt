@@ -1,0 +1,49 @@
+================================================================================
+  STORAGEBERRY - THE LIGHTWEIGHT SELF-HOSTED CLOUD FOR RASPBERRY PI
+================================================================================
+
+1. VİZYON (THE VISION)
+----------------------
+Nextcloud harika bir proje, ancak Raspberry Pi gibi sınırlı kaynaklara sahip
+donanımlarda hantal kalabiliyor (PHP/Apache yükü, veritabanı karmaşıklığı).
+StorageBerry'nin amacı:
+- Raspberry Pi Zero 2W'dan Pi 5'e kadar her cihazda "yağ gibi" akması.
+- Kurulum gerektirmeyen, sadece Node.js ile çalışan tak-çalıştır yapı.
+- Minimalist ama modern (Sharp Edge / Glassmorphism) bir arayüz.
+
+2. TEMEL FELSEFE (CORE PHILOSOPHY)
+----------------------------------
+- "Hafif ama Güçlü": Veritabanı olarak karmaşık SQL sistemleri yerine optimize
+  edilmiş JSON-based sistemler kullanarak disk I/O yükünü azaltmak.
+- "Entegre Ekosistem": Dosya depolama, Takvim (CalDAV), Kişiler (CardDAV) ve
+  RSS Okuyucu gibi en çok ihtiyaç duyulan özelliklerin tek bir pakette sunulması.
+- "Standart Uyumluluğu": WebDAV protokolünü tam destekleyerek Windows Explorer,
+  macOS Finder ve mobil (DAVx5) uygulamalarıyla sorunsuz senkronizasyon.
+
+3. NEDEN RASPBERRY PI? (WHY RASPBERRY PI?)
+------------------------------------------
+Pi kullanıcıları genellikle cihazlarını 7/24 açık tutar. StorageBerry, bu 
+kullanıcıların donanımlarını zorlamadan kendi özel bulutlarını kurmalarını sağlar.
+- CPU Dostu: JIT derlemeli Node.js ile hızlı tepki süresi.
+- RAM Cimrisi: Sadece gerekli modüller yüklendiği için düşük bellek kullanımı.
+- SD Kart Dostu: Gereksiz yazma işlemlerinden kaçınan dosya yapısı.
+
+4. ÖNE ÇIKAN ÖZELLİKLER (HIGHLIGHTS)
+------------------------------------
+- Files: Hızlı WebDAV desteği ve tarayıcı içi medya önizleme.
+- PIM: Takvim ve Kişiler yönetimi (Mobil cihazlarla tam uyumlu).
+- FreshRSS Integration: Dahili RSS okuyucu ve Google Reader API desteğiyle
+  mobil RSS uygulamalarıyla senkronizasyon.
+- Custom Themes: Her kullanıcının kendi CSS dünyasını yaratabilmesi (Nothing Phone vs).
+
+5. GELECEK HEDEFLERİ (ROADMAP)
+------------------------------
+- Çoklu kullanıcı desteği ve gelişmiş yetkilendirme.
+- Harici sürücülerin (USB HDD/SSD) otomatik bağlanması ve yönetimi.
+- Uçtan uca şifreleme (E2EE) opsiyonu.
+- Hafif bir Docker imajı ve tek komutla kurulum (one-line installer).
+
+--------------------------------------------------------------------------------
+StorageBerry, "Kendi verin, kendi kuralların, kendi donanımın" diyenler için 
+en hafif ve en şık çözüm olmayı hedefler.
+================================================================================

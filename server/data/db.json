@@ -1,0 +1,693 @@
+{
+  "calendarSettings": {
+    "country": "TR",
+    "religion": "islam",
+    "calendarificKey": "sJTbJHxSbeBeM5qg3trIhzpxAoYRTWwq"
+  },
+  "appSettings": {
+    "language": "tr"
+  },
+  "userData": {
+    "berry": {
+      "todos": [
+        {
+          "id": "87de4251-dc48-4ee5-9802-9bee81d4261f",
+          "text": "Test Gorevi",
+          "period": "morning",
+          "done": false
+        }
+      ],
+      "schedule": {},
+      "notes": [
+        {
+          "id": "24901b1f-c051-4dad-937d-adfe9a571f7d",
+          "title": "Test Notu",
+          "content": "Bu bir test notudur.",
+          "color": "#ff3366",
+          "createdAt": 1777565529385,
+          "updatedAt": 1777565529385
+        }
+      ],
+      "rss": {
+        "feeds": [
+          {
+            "id": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+            "title": "BBC News",
+            "description": "BBC News - Technology",
+            "image": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
+            "category": "Teknoloji",
+            "addedAt": 1778161609563,
+            "lastFetched": 1778180235875,
+            "errorCount": 0,
+            "lastError": null
+          }
+        ],
+        "articles": [
+          {
+            "id": "e2083ad6-5e93-460b-b09a-0c941ad037fb",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "The no-nonsense judge calling the shots in Musk v Altman trial",
+            "link": "https://www.bbc.com/news/articles/cx214rnlpn7o?at_medium=RSS&at_campaign=rss",
+            "content": "The feud has fuelled a costly showdown between two tech titans.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611c/live/9f240970-49ea-11f1-9921-0be54b6c608a.jpg",
+            "author": "",
+            "pubDate": "Wed, 06 May 2026 23:52:48 GMT",
+            "guid": "https://www.bbc.com/news/articles/cx214rnlpn7o#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "8e2ceae5-1b05-4691-a0a3-c27cebfc4c6c",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Former OpenAI board member says Elon Musk offered her sperm donations",
+            "link": "https://www.bbc.com/news/articles/c33243j44p8o?at_medium=RSS&at_campaign=rss",
+            "content": "Shivon Zilis is the mother of four of Musk's children. That relationship began as she advised OpenAI.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/95e3/live/2dfa9ad0-496c-11f1-8ac1-2336fddb3c06.jpg",
+            "author": "",
+            "pubDate": "Wed, 06 May 2026 20:05:02 GMT",
+            "guid": "https://www.bbc.com/news/articles/c33243j44p8o#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "9477a8c7-1cd1-4b1f-8a23-728f8b09802e",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Robot wars - what an operation in Ukraine tells us about the battlefield of the near future",
+            "link": "https://www.bbc.com/news/articles/c9d35v126vyo?at_medium=RSS&at_campaign=rss",
+            "content": "After Ukraine's President Zelensky said territory had been captured using just robots and drones, what is the future of unmanned warfare?",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab9e/live/ba2baae0-493e-11f1-861c-270dbba6d6ae.png",
+            "author": "",
+            "pubDate": "Wed, 06 May 2026 11:59:44 GMT",
+            "guid": "https://www.bbc.com/news/articles/c9d35v126vyo#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "d425c357-9d2b-4297-a378-106f266c0c25",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "'I thought he was going to hit me,' OpenAI co-founder says of Musk",
+            "link": "https://www.bbc.com/news/articles/cn7pg8ymgezo?at_medium=RSS&at_campaign=rss",
+            "content": "OpenAI president Greg Brockman spoke during the second week of a month-long trial between Elon Musk and OpenAI's Sam Altman.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13b7/live/32cb10e0-48b7-11f1-90e6-350a323e11ac.jpg",
+            "author": "",
+            "pubDate": "Wed, 06 May 2026 07:10:16 GMT",
+            "guid": "https://www.bbc.com/news/articles/cn7pg8ymgezo#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "5210652b-b313-4fc9-9ed3-c3b32e1cabe3",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Apple to pay up to $95 to some US iPhone buyers over AI lawsuit",
+            "link": "https://www.bbc.com/news/articles/c0j2nydnzy7o?at_medium=RSS&at_campaign=rss",
+            "content": "Claims from last year said the tech firm’s advertising of Apple Intelligence fooled iPhone buyers.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4139/live/e64eeb80-4927-11f1-ac78-2112837ce2aa.jpg",
+            "author": "",
+            "pubDate": "Wed, 06 May 2026 00:15:14 GMT",
+            "guid": "https://www.bbc.com/news/articles/c0j2nydnzy7o#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "1f14368e-a089-4b99-9ef0-1e3d7b3cb2ae",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "US to safety test new AI models from Google, Microsoft, xAI",
+            "link": "https://www.bbc.com/news/articles/cgjp2we2j8go?at_medium=RSS&at_campaign=rss",
+            "content": "New agreements between the companies and the Commerce department build on Biden-era pacts.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78a3/live/9a5fdc10-48b5-11f1-90e6-350a323e11ac.jpg",
+            "author": "",
+            "pubDate": "Tue, 05 May 2026 20:16:24 GMT",
+            "guid": "https://www.bbc.com/news/articles/cgjp2we2j8go#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "d7301a66-8ae9-40aa-9142-d474f1228802",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Pornhub to become accessible again for some UK users",
+            "link": "https://www.bbc.com/news/articles/cwy27q05gj2o?at_medium=RSS&at_campaign=rss",
+            "content": "UK iPhone users who have completed Apple's device-based age checks will no longer be blocked from the site's adult content.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8092/live/ed945930-4872-11f1-b010-8f8612d9ae2e.jpg",
+            "author": "",
+            "pubDate": "Tue, 05 May 2026 14:09:28 GMT",
+            "guid": "https://www.bbc.com/news/articles/cwy27q05gj2o#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "5b5c52ae-9c31-45be-9552-5878029231f2",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Oscars says AI actors and writing cannot win awards",
+            "link": "https://www.bbc.com/news/articles/cx21dl3v7d3o?at_medium=RSS&at_campaign=rss",
+            "content": "The academy that controls the Oscars on Friday issued new award eligibility requirements around the use of artificial intelligence in film.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44b2/live/660b2060-45ad-11f1-b552-73094d4d31d4.jpg",
+            "author": "",
+            "pubDate": "Fri, 01 May 2026 22:30:59 GMT",
+            "guid": "https://www.bbc.com/news/articles/cx21dl3v7d3o#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "f6d9f0c9-baa8-4b34-a104-453a6433aaa6",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Bright idea? UK firm pioneers data centres using lampposts",
+            "link": "https://www.bbc.com/news/articles/c98r4e594p7o?at_medium=RSS&at_campaign=rss",
+            "content": "The solar-powered iLamps will have a built-in Nvidia chip but there are questions over their security and scalability.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/566c/live/8f296790-4558-11f1-9a22-0d95a530f5f0.jpg",
+            "author": "",
+            "pubDate": "Fri, 01 May 2026 21:23:33 GMT",
+            "guid": "https://www.bbc.com/news/articles/c98r4e594p7o#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "faf90e26-86e8-4200-8e23-8543953ef283",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Pentagon says US military to be an 'AI-first' fighting force",
+            "link": "https://www.bbc.com/news/articles/cy02gjq2987o?at_medium=RSS&at_campaign=rss",
+            "content": "The US military has agreed eight new contracts with big tech firms as it expands its artificial intelligence capabilities.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cea0/live/29be13d0-45a1-11f1-8f01-030759c40642.jpg",
+            "author": "",
+            "pubDate": "Fri, 01 May 2026 21:09:52 GMT",
+            "guid": "https://www.bbc.com/news/articles/cy02gjq2987o#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "c56d33bd-ae13-431a-aa0d-b2cdba510ed5",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Elon Musk's latest Tesla pay valued at $158bn - but he can't pocket it",
+            "link": "https://www.bbc.com/news/articles/c302pd565pqo?at_medium=RSS&at_campaign=rss",
+            "content": "Musk must meet a range of ambitious milestones at Tesla to justify the monster pay packet - so far he has not.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a02/live/93e72070-4589-11f1-ac78-2112837ce2aa.jpg",
+            "author": "",
+            "pubDate": "Fri, 01 May 2026 16:23:13 GMT",
+            "guid": "https://www.bbc.com/news/articles/c302pd565pqo#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "40c5116d-ca85-4568-a85f-024193c715a7",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Spotify adds 'Verified' badges to distinguish human artists from AI",
+            "link": "https://www.bbc.com/news/articles/c5yerr4m1yno?at_medium=RSS&at_campaign=rss",
+            "content": "The music streaming platform will review criteria such as artists' live dates and social media presence.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d379/live/9f35a8f0-4545-11f1-8ea3-630273c214ab.jpg",
+            "author": "",
+            "pubDate": "Fri, 01 May 2026 11:29:35 GMT",
+            "guid": "https://www.bbc.com/news/articles/c5yerr4m1yno#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "f1c74a00-70e9-446c-9535-3f9ac17d8a53",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Apple says iPhone 17 'most popular ever' as sales soar",
+            "link": "https://www.bbc.com/news/articles/ce8pdk3l4d2o?at_medium=RSS&at_campaign=rss",
+            "content": "The record results come as boss Tim Cook is preparing to bow out after 15 years at the helm.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df03/live/e08d62b0-44ce-11f1-ac78-2112837ce2aa.jpg",
+            "author": "",
+            "pubDate": "Fri, 01 May 2026 09:33:43 GMT",
+            "guid": "https://www.bbc.com/news/articles/ce8pdk3l4d2o#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "da30a150-a744-4feb-aa2b-9c5ef1e4e732",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Tech Life",
+            "link": "https://www.bbc.co.uk/sounds/play/w3ct8jxt?at_medium=RSS&at_campaign=rss",
+            "content": "A sleep apnoea wearable. Plus, tech to free up hospital beds and a breast health app.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0njgdht.jpg",
+            "author": "",
+            "pubDate": "Tue, 05 May 2026 19:30:00 GMT",
+            "guid": "https://www.bbc.co.uk/sounds/play/w3ct8jxt#2",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "48a66b75-4c5d-4338-b3b2-d457e7355fc5",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Tech Life",
+            "link": "https://www.bbc.co.uk/sounds/play/w3ct8jxs?at_medium=RSS&at_campaign=rss",
+            "content": "Workers train AI to identify everyday objects by labelling items in photos and videos.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0nh4hhr.jpg",
+            "author": "",
+            "pubDate": "Tue, 28 Apr 2026 19:32:00 GMT",
+            "guid": "https://www.bbc.co.uk/sounds/play/w3ct8jxs#2",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "a2ee0412-077e-4003-a775-4dcd47363d1c",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Tech Life",
+            "link": "https://www.bbc.co.uk/sounds/play/w3ct8jxr?at_medium=RSS&at_campaign=rss",
+            "content": "How to say goodbye and pay tribute to a loved one - with a hologram.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ngd4cc.jpg",
+            "author": "",
+            "pubDate": "Tue, 21 Apr 2026 20:15:00 GMT",
+            "guid": "https://www.bbc.co.uk/sounds/play/w3ct8jxr#2",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "d2313487-805d-4ce8-bd74-03a9754d1a65",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Tech Life",
+            "link": "https://www.bbc.co.uk/sounds/play/w3ct8jxq?at_medium=RSS&at_campaign=rss",
+            "content": "Can pedestrians, runners and cyclists safely share the road with self-driving vehicles?",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0nddh9q.jpg",
+            "author": "",
+            "pubDate": "Tue, 14 Apr 2026 21:30:00 GMT",
+            "guid": "https://www.bbc.co.uk/sounds/play/w3ct8jxq#2",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "b6f02994-cf03-446f-86db-ff5f89138d93",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Tech Now",
+            "link": "https://www.bbc.co.uk/iplayer/episode/m002w3sl?at_medium=RSS&at_campaign=rss",
+            "content": "Harriet Bradshaw finds out how AI is being used to help solve an art history mystery.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0nht181.jpg",
+            "author": "",
+            "pubDate": "Sat, 02 May 2026 01:00:00 GMT",
+            "guid": "https://www.bbc.co.uk/iplayer/episode/m002w3sl#3",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "7b6f5fbc-5fa1-4e21-aa59-e8035da33bc0",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Tech Now",
+            "link": "https://www.bbc.co.uk/iplayer/episode/m002tvm7?at_medium=RSS&at_campaign=rss",
+            "content": "Shiona McCallum tours Blenheim Palace, exploring the tech aiding its restoration.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n9zb5q.jpg",
+            "author": "",
+            "pubDate": "Sat, 04 Apr 2026 01:00:00 GMT",
+            "guid": "https://www.bbc.co.uk/iplayer/episode/m002tvm7#3",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "9c060084-4972-4354-b8f1-5d32e8aa5f65",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Tech Now",
+            "link": "https://www.bbc.co.uk/iplayer/episode/m002tkdv?at_medium=RSS&at_campaign=rss",
+            "content": "How research linking climate change and extreme weather events is being used in lawsuits.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n987mt.jpg",
+            "author": "",
+            "pubDate": "Sat, 28 Mar 2026 01:00:09 GMT",
+            "guid": "https://www.bbc.co.uk/iplayer/episode/m002tkdv#3",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "1077deac-a595-4a73-8c86-9935d18b5aeb",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Tech Now",
+            "link": "https://www.bbc.co.uk/iplayer/episode/m002t71c?at_medium=RSS&at_campaign=rss",
+            "content": "Alasdair Keane visits the underground insect farm turning food waste into animal feed.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n7t7h2.jpg",
+            "author": "",
+            "pubDate": "Sat, 21 Mar 2026 01:00:17 GMT",
+            "guid": "https://www.bbc.co.uk/iplayer/episode/m002t71c#3",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778166604600
+          },
+          {
+            "id": "81573c99-5f58-4bb0-a7c1-e77575c1c338",
+            "feedId": "6a985422-ed54-4b15-944a-64bd2cad3259",
+            "title": "Meta brings High Court challenge over Ofcom fees",
+            "link": "https://www.bbc.com/news/articles/cj0pqpgvvn2o?at_medium=RSS&at_campaign=rss",
+            "content": "Meta said Ofcom's calculations were \"disproportionate\"; the regulator said it would defend its position.",
+            "summary": "",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49b2/live/00387d60-4a2a-11f1-bfb3-af42b3144659.jpg",
+            "author": "",
+            "pubDate": "Thu, 07 May 2026 16:30:55 GMT",
+            "guid": "https://www.bbc.com/news/articles/cj0pqpgvvn2o#0",
+            "read": false,
+            "starred": false,
+            "fetchedAt": 1778171549082
+          }
+        ],
+        "settings": {
+          "refreshInterval": 5,
+          "maxArticlesPerFeed": 100,
+          "theme": "default",
+          "customCss": "",
+          "readOnScroll": false,
+          "showImages": true,
+          "fontSize": "default",
+          "layout": "list",
+          "greaderApiKey": "pi"
+        }
+      }
+    }
+  },
+  "files": [
+    {
+      "id": "ee4b76d6-26e5-4e01-96f0-d7f4df6e5dbe",
+      "name": "README-BENÄ° OKU.txt",
+      "original_name": "README-BENÄ° OKU.txt",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/README-BENİ OKU.txt",
+      "size": 11422,
+      "mimetype": "text/plain",
+      "path": "goodbyedpi-0.2.3rc3-turkey/README-BENİ OKU.txt",
+      "created_at": "2026-04-28T15:18:02.124Z",
+      "is_deleted": false
+    },
+    {
+      "id": "391ec41a-9993-4cf4-8311-f8a92bf8448d",
+      "name": "service_install_dnsredir_turkey.cmd",
+      "original_name": "service_install_dnsredir_turkey.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey.cmd",
+      "size": 804,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey.cmd",
+      "created_at": "2026-04-28T15:18:02.130Z",
+      "is_deleted": false
+    },
+    {
+      "id": "533e872c-ea95-41d1-a904-178390873d04",
+      "name": "service_install_dnsredir_turkey_alternative2_superonline.cmd",
+      "original_name": "service_install_dnsredir_turkey_alternative2_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative2_superonline.cmd",
+      "size": 801,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative2_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.136Z",
+      "is_deleted": false
+    },
+    {
+      "id": "0d3f4d00-f423-47bf-ad53-aa1f92a13f9e",
+      "name": "service_install_dnsredir_turkey_alternative3_superonline.cmd",
+      "original_name": "service_install_dnsredir_turkey_alternative3_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative3_superonline.cmd",
+      "size": 749,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative3_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.139Z",
+      "is_deleted": false
+    },
+    {
+      "id": "708775f9-2a78-4dec-b155-3e6179715943",
+      "name": "service_install_dnsredir_turkey_alternative4_superonline.cmd",
+      "original_name": "service_install_dnsredir_turkey_alternative4_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative4_superonline.cmd",
+      "size": 740,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative4_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.143Z",
+      "is_deleted": false
+    },
+    {
+      "id": "2ac8676a-8770-4e96-9d0f-2f32694aac0a",
+      "name": "service_install_dnsredir_turkey_alternative5_superonline.cmd",
+      "original_name": "service_install_dnsredir_turkey_alternative5_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative5_superonline.cmd",
+      "size": 740,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative5_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.146Z",
+      "is_deleted": false
+    },
+    {
+      "id": "cf25bf1d-1424-4d24-9841-0d3a0dcd72d6",
+      "name": "service_install_dnsredir_turkey_alternative6_superonline.cmd",
+      "original_name": "service_install_dnsredir_turkey_alternative6_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative6_superonline.cmd",
+      "size": 653,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative6_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.150Z",
+      "is_deleted": false
+    },
+    {
+      "id": "ba443965-4784-40fd-b04b-e7386ed7d0c1",
+      "name": "service_install_dnsredir_turkey_alternative_superonline.cmd",
+      "original_name": "service_install_dnsredir_turkey_alternative_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative_superonline.cmd",
+      "size": 808,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.154Z",
+      "is_deleted": false
+    },
+    {
+      "id": "65fb5b08-35b8-40e3-b786-cf19e3061c83",
+      "name": "service_remove.cmd",
+      "original_name": "service_remove.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_remove.cmd",
+      "size": 355,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_remove.cmd",
+      "created_at": "2026-04-28T15:18:02.157Z",
+      "is_deleted": false
+    },
+    {
+      "id": "e3f17c72-d9c8-4138-89ad-186b9e0e2628",
+      "name": "turkey_dnsredir.cmd",
+      "original_name": "turkey_dnsredir.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir.cmd",
+      "size": 303,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir.cmd",
+      "created_at": "2026-04-28T15:18:02.161Z",
+      "is_deleted": false
+    },
+    {
+      "id": "831fe3d3-ddeb-4afe-a77b-2e164139089a",
+      "name": "turkey_dnsredir_alternative2_superonline.cmd",
+      "original_name": "turkey_dnsredir_alternative2_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative2_superonline.cmd",
+      "size": 204,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative2_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.164Z",
+      "is_deleted": false
+    },
+    {
+      "id": "84465278-2046-4144-aa27-971edffa5584",
+      "name": "turkey_dnsredir_alternative3_superonline.cmd",
+      "original_name": "turkey_dnsredir_alternative3_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative3_superonline.cmd",
+      "size": 300,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative3_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.168Z",
+      "is_deleted": false
+    },
+    {
+      "id": "9e1546eb-8d9b-431c-8bcb-4d5239714684",
+      "name": "turkey_dnsredir_alternative4_superonline.cmd",
+      "original_name": "turkey_dnsredir_alternative4_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative4_superonline.cmd",
+      "size": 302,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative4_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.172Z",
+      "is_deleted": false
+    },
+    {
+      "id": "a86ba756-c937-408e-b1ea-f3ce5f869d8f",
+      "name": "turkey_dnsredir_alternative5_superonline.cmd",
+      "original_name": "turkey_dnsredir_alternative5_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative5_superonline.cmd",
+      "size": 302,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative5_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.175Z",
+      "is_deleted": false
+    },
+    {
+      "id": "dd075a6f-304f-4d5f-8f6e-2e2adb829104",
+      "name": "turkey_dnsredir_alternative6_superonline.cmd",
+      "original_name": "turkey_dnsredir_alternative6_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative6_superonline.cmd",
+      "size": 215,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative6_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.179Z",
+      "is_deleted": false
+    },
+    {
+      "id": "f3a14ba0-a11a-4232-9a04-120fd02755e6",
+      "name": "turkey_dnsredir_alternative_superonline.cmd",
+      "original_name": "turkey_dnsredir_alternative_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative_superonline.cmd",
+      "size": 213,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.182Z",
+      "is_deleted": false
+    },
+    {
+      "id": "694fbdfb-b65f-4243-b8e1-c86d62029fd0",
+      "name": "goodbyedpi.exe",
+      "original_name": "goodbyedpi.exe",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86_64/goodbyedpi.exe",
+      "size": 101888,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86_64/goodbyedpi.exe",
+      "created_at": "2026-04-28T15:18:02.186Z",
+      "is_deleted": false
+    },
+    {
+      "id": "c3a0a3f5-a308-48e2-a17d-90b338ea9c40",
+      "name": "WinDivert.dll",
+      "original_name": "WinDivert.dll",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86_64/WinDivert.dll",
+      "size": 47104,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86_64/WinDivert.dll",
+      "created_at": "2026-04-28T15:18:02.190Z",
+      "is_deleted": false
+    },
+    {
+      "id": "188dadc3-345e-4a0f-a639-4e90041473b7",
+      "name": "WinDivert64.sys",
+      "original_name": "WinDivert64.sys",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86_64/WinDivert64.sys",
+      "size": 92120,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86_64/WinDivert64.sys",
+      "created_at": "2026-04-28T15:18:02.195Z",
+      "is_deleted": false
+    },
+    {
+      "id": "e5a77d9f-722b-46e5-8737-10173c8adb71",
+      "name": "goodbyedpi.exe",
+      "original_name": "goodbyedpi.exe",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86/goodbyedpi.exe",
+      "size": 100864,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86/goodbyedpi.exe",
+      "created_at": "2026-04-28T15:18:02.199Z",
+      "is_deleted": false
+    },
+    {
+      "id": "1b3ddf9f-ac40-466d-a553-c6f5f66acdd6",
+      "name": "WinDivert.dll",
+      "original_name": "WinDivert.dll",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86/WinDivert.dll",
+      "size": 43008,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86/WinDivert.dll",
+      "created_at": "2026-04-28T15:18:02.204Z",
+      "is_deleted": false
+    },
+    {
+      "id": "58769ef8-33eb-48a5-ac17-00356aebf2cb",
+      "name": "WinDivert32.sys",
+      "original_name": "WinDivert32.sys",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86/WinDivert32.sys",
+      "size": 77784,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86/WinDivert32.sys",
+      "created_at": "2026-04-28T15:18:02.208Z",
+      "is_deleted": false
+    },
+    {
+      "id": "9b679655-e2fe-4de7-ba3a-6c84a2bbba99",
+      "name": "WinDivert64.sys",
+      "original_name": "WinDivert64.sys",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86/WinDivert64.sys",
+      "size": 92120,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86/WinDivert64.sys",
+      "created_at": "2026-04-28T15:18:02.212Z",
+      "is_deleted": false
+    }
+  ],
+  "shares": [
+    {
+      "id": "e40c8ae6-2799-4241-a46c-8566e43318db",
+      "file_id": "3943959d-7259-4008-b4da-2c73c0176783",
+      "token": "eec7a591",
+      "created_at": "2026-04-28T14:48:11.602Z"
+    },
+    {
+      "id": "7ba857cf-9e96-4595-8017-e293b7e0640e",
+      "file_id": "e5a77d9f-722b-46e5-8737-10173c8adb71",
+      "token": "f35e39f2",
+      "created_at": "2026-04-28T15:19:28.225Z"
+    },
+    {
+      "token": "37e4f428",
+      "filePath": "goodbyedpi-0.2.3rc3-turkey/README-BENİ OKU.txt",
+      "created_at": "2026-04-28T15:37:22.417Z"
+    },
+    {
+      "token": "e8bfbf6c",
+      "filePath": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative5_superonline.cmd",
+      "created_at": "2026-04-28T17:02:21.273Z"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "ef999a77-1c8a-4e04-afcb-d7d2f10e5790",
+      "name": "hasan",
+      "info": "788310",
+      "created_at": "2026-04-28T15:59:22.407Z"
+    }
+  ],
+  "events": [],
+  "dav_credentials": {
+    "username": "hasan",
+    "password": "788310"
+  },
+  "users": [
+    {
+      "id": "0b0ce8e9-7c22-4a8b-810b-fa990e6180fb",
+      "username": "berry",
+      "password": "pi",
+      "role": "admin",
+      "quota": 0
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   StorageBerry FreshRSS — Nothing Theme
+   Inspired by Nothing Phone's Glyph Interface
+   Dot matrix pattern, glowing LED strips, particle effects
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ─── CSS Variables Override ─────────────────────────────────────────────── */
+.rss-container.theme-nothing {
+  --nothing-bg: #0a0a0a;
+  --nothing-surface: #111111;
+  --nothing-surface-2: #1a1a1a;
+  --nothing-border: #2a2a2a;
+  --nothing-text: #e8e8e8;
+  --nothing-text-dim: #888888;
+  --nothing-text-muted: #555555;
+  --nothing-glow: #d4d4d4;
+  --nothing-glow-rgb: 212, 212, 212;
+  --nothing-dot-color: rgba(255, 255, 255, 0.06);
+  --nothing-dot-active: rgba(255, 255, 255, 0.15);
+  --nothing-red: #ff3b3b;
+
+  background: var(--nothing-bg);
+  color: var(--nothing-text);
+  font-family: 'NDot', 'Space Grotesk', 'Inter', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ─── Dot Matrix Background ──────────────────────────────────────────────── */
+.rss-container.theme-nothing::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: radial-gradient(circle, var(--nothing-dot-color) 1px, transparent 1px);
+  background-size: 20px 20px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ─── Animated Glow Orb (behind content) ─────────────────────────────────── */
+.rss-container.theme-nothing::after {
+  content: '';
+  position: fixed;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(var(--nothing-glow-rgb), 0.08) 0%, transparent 70%);
+  border-radius: 50%;
+  top: 50%;
+  right: -100px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  z-index: 0;
+  animation: nothing-orb-float 8s ease-in-out infinite;
+}
+
+@keyframes nothing-orb-float {
+  0%, 100% { transform: translateY(-50%) scale(1); opacity: 0.6; }
+  50% { transform: translateY(-60%) scale(1.1); opacity: 1; }
+}
+
+/* ─── Glyph Strip Lines ──────────────────────────────────────────────────── */
+.rss-container.theme-nothing .rss-feed-list {
+  border-right: 1px solid var(--nothing-border);
+  background: var(--nothing-surface);
+  position: relative;
+  z-index: 1;
+}
+
+.rss-container.theme-nothing .rss-feed-list::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(var(--nothing-glow-rgb), 0.3) 20%,
+    rgba(var(--nothing-glow-rgb), 0.6) 40%,
+    rgba(var(--nothing-glow-rgb), 0.3) 60%,
+    transparent 80%,
+    rgba(var(--nothing-glow-rgb), 0.2) 90%,
+    transparent 100%
+  );
+  animation: glyph-strip 4s ease-in-out infinite;
+}
+
+@keyframes glyph-strip {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+/* ─── Feed Items ─────────────────────────────────────────────────────────── */
+.rss-container.theme-nothing .rss-feed-item {
+  border-left: 3px solid transparent;
+  padding: 12px 16px;
+  transition: all 0.2s ease;
+  position: relative;
+  z-index: 1;
+  color: var(--nothing-text-dim);
+}
+
+.rss-container.theme-nothing .rss-feed-item:hover {
+  background: var(--nothing-surface-2);
+  color: var(--nothing-text);
+}
+
+.rss-container.theme-nothing .rss-feed-item.active {
+  background: var(--nothing-surface-2);
+  border-left-color: var(--nothing-glow);
+  color: var(--nothing-text);
+  box-shadow: inset 0 0 20px rgba(var(--nothing-glow-rgb), 0.03);
+}
+
+.rss-container.theme-nothing .rss-feed-item .feed-unread-badge {
+  background: transparent;
+  color: var(--nothing-glow);
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 0;
+  border: 1px solid rgba(var(--nothing-glow-rgb), 0.3);
+  min-width: 20px;
+  text-align: center;
+  font-family: 'Space Mono', monospace;
+  text-shadow: 0 0 8px rgba(var(--nothing-glow-rgb), 0.5);
+}
+
+/* ─── Category Headers ───────────────────────────────────────────────────── */
+.rss-container.theme-nothing .rss-category-header {
+  font-size: 0.55rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--nothing-text-muted);
+  padding: 14px 16px 6px;
+  position: relative;
+  z-index: 1;
+}
+
+.rss-container.theme-nothing .rss-category-header::before {
+  content: '●';
+  margin-right: 8px;
+  font-size: 6px;
+  vertical-align: middle;
+  color: var(--nothing-glow);
+  text-shadow: 0 0 6px rgba(var(--nothing-glow-rgb), 0.8);
+}
+
+/* ─── Article List ───────────────────────────────────────────────────────── */
+.rss-container.theme-nothing .rss-article-item {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--nothing-border);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.rss-container.theme-nothing .rss-article-item:hover {
+  background: var(--nothing-surface-2);
+}
+
+.rss-container.theme-nothing .rss-article-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--nothing-dot-active);
+  transition: all 0.2s;
+}
+
+.rss-container.theme-nothing .rss-article-item:hover::before {
+  background: var(--nothing-glow);
+  box-shadow: 0 0 8px rgba(var(--nothing-glow-rgb), 0.6);
+  width: 6px;
+  height: 6px;
+}
+
+.rss-container.theme-nothing .rss-article-item.unread::before {
+  background: var(--nothing-glow);
+  box-shadow: 0 0 6px rgba(var(--nothing-glow-rgb), 0.4);
+}
+
+.rss-container.theme-nothing .rss-article-item.unread .article-title {
+  font-weight: 600;
+  color: var(--nothing-text);
+}
+
+.rss-container.theme-nothing .rss-article-item.read .article-title {
+  font-weight: 400;
+  color: var(--nothing-text-dim);
+}
+
+.rss-container.theme-nothing .rss-article-item .article-title {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin-bottom: 4px;
+  letter-spacing: 0.2px;
+}
+
+.rss-container.theme-nothing .rss-article-item .article-meta {
+  font-size: 0.62rem;
+  color: var(--nothing-text-muted);
+  font-family: 'Space Mono', 'Courier New', monospace;
+  letter-spacing: 0.5px;
+}
+
+.rss-container.theme-nothing .rss-article-item .article-snippet {
+  font-size: 0.72rem;
+  color: var(--nothing-text-dim);
+  margin-top: 6px;
+  line-height: 1.5;
+  opacity: 0.7;
+}
+
+/* ─── Article Reader ─────────────────────────────────────────────────────── */
+.rss-container.theme-nothing .rss-article-reader {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 36px 28px;
+  position: relative;
+  z-index: 1;
+}
+
+.rss-container.theme-nothing .rss-article-reader .article-header {
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--nothing-border);
+  position: relative;
+}
+
+/* Dotted line separator */
+.rss-container.theme-nothing .rss-article-reader .article-header::after {
+  content: '· · · · · · · · · · · · · · · · · · · · ·';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: rgba(var(--nothing-glow-rgb), 0.2);
+  overflow: hidden;
+  height: 10px;
+  line-height: 10px;
+}
+
+.rss-container.theme-nothing .rss-article-reader .article-header h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 14px;
+  color: var(--nothing-text);
+  letter-spacing: -0.3px;
+}
+
+.rss-container.theme-nothing .rss-article-reader .article-header .meta-row {
+  font-size: 0.7rem;
+  color: var(--nothing-text-dim);
+  font-family: 'Space Mono', monospace;
+  letter-spacing: 0.5px;
+}
+
+.rss-container.theme-nothing .rss-article-reader .article-header .feed-badge {
+  background: transparent;
+  color: var(--nothing-glow);
+  padding: 3px 12px;
+  border-radius: 0;
+  border: 1px solid rgba(var(--nothing-glow-rgb), 0.3);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px rgba(var(--nothing-glow-rgb), 0.3);
+}
+
+.rss-container.theme-nothing .rss-article-reader .article-body {
+  font-size: 0.92rem;
+  line-height: 1.85;
+  color: var(--nothing-text-dim);
+}
+
+.rss-container.theme-nothing .rss-article-reader .article-body img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 2px;
+  margin: 20px 0;
+  border: 1px solid var(--nothing-border);
+}
+
+.rss-container.theme-nothing .rss-article-reader .article-body a {
+  color: var(--nothing-glow);
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(var(--nothing-glow-rgb), 0.3);
+  transition: all 0.15s;
+}
+
+.rss-container.theme-nothing .rss-article-reader .article-body a:hover {
+  text-shadow: 0 0 12px rgba(var(--nothing-glow-rgb), 0.5);
+  border-bottom-style: solid;
+}
+
+.rss-container.theme-nothing .rss-article-reader .article-body blockquote {
+  border-left: 2px solid rgba(var(--nothing-glow-rgb), 0.3);
+  padding: 12px 20px;
+  margin: 20px 0;
+  background: var(--nothing-surface);
+  color: var(--nothing-text-dim);
+  font-style: normal;
+  position: relative;
+}
+
+.rss-container.theme-nothing .rss-article-reader .article-body blockquote::before {
+  content: '○';
+  position: absolute;
+  left: -6px;
+  top: 12px;
+  font-size: 8px;
+  color: var(--nothing-glow);
+  text-shadow: 0 0 6px rgba(var(--nothing-glow-rgb), 0.5);
+}
+
+.rss-container.theme-nothing .rss-article-reader .article-body pre,
+.rss-container.theme-nothing .rss-article-reader .article-body code {
+  background: var(--nothing-surface);
+  border: 1px solid var(--nothing-border);
+  color: var(--nothing-glow);
+  font-family: 'Space Mono', 'Courier New', monospace;
+}
+
+/* ─── Star Button ────────────────────────────────────────────────────────── */
+.rss-container.theme-nothing .star-btn {
+  color: var(--nothing-text-muted);
+  transition: all 0.2s;
+}
+
+.rss-container.theme-nothing .star-btn:hover {
+  color: var(--nothing-glow);
+  text-shadow: 0 0 12px rgba(var(--nothing-glow-rgb), 0.6);
+}
+
+.rss-container.theme-nothing .star-btn.active {
+  color: var(--nothing-glow);
+  text-shadow: 0 0 16px rgba(var(--nothing-glow-rgb), 0.8);
+}
+
+/* ─── Scrollbar ──────────────────────────────────────────────────────────── */
+.rss-container.theme-nothing ::-webkit-scrollbar {
+  width: 4px;
+}
+
+.rss-container.theme-nothing ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.rss-container.theme-nothing ::-webkit-scrollbar-thumb {
+  background: var(--nothing-border);
+  border-radius: 2px;
+}
+
+.rss-container.theme-nothing ::-webkit-scrollbar-thumb:hover {
+  background: rgba(var(--nothing-glow-rgb), 0.3);
+}
+
+/* ─── Add Feed ───────────────────────────────────────────────────────────── */
+.rss-container.theme-nothing .rss-add-feed {
+  background: var(--nothing-surface);
+  border: 1px solid var(--nothing-border);
+  border-radius: 0;
+}
+
+.rss-container.theme-nothing .rss-add-feed input {
+  background: var(--nothing-bg) !important;
+  border: 1px solid var(--nothing-border) !important;
+  color: var(--nothing-text) !important;
+  border-radius: 0 !important;
+  font-family: 'Space Mono', monospace;
+}
+
+/* ─── Empty State ────────────────────────────────────────────────────────── */
+.rss-container.theme-nothing .rss-empty-state {
+  color: var(--nothing-text-muted);
+}
+
+.rss-container.theme-nothing .rss-empty-state .empty-icon {
+  border: 1px solid var(--nothing-border);
+  border-radius: 0;
+  position: relative;
+}
+
+/* Animated dot grid in empty state */
+.rss-container.theme-nothing .rss-empty-state .empty-icon::before {
+  content: '⊙';
+  font-size: 24px;
+  color: rgba(var(--nothing-glow-rgb), 0.3);
+  animation: nothing-pulse 2s ease-in-out infinite;
+}
+
+@keyframes nothing-pulse {
+  0%, 100% { opacity: 0.3; text-shadow: none; }
+  50% { opacity: 1; text-shadow: 0 0 20px rgba(var(--nothing-glow-rgb), 0.6); }
+}
+
+/* ─── Glyph Particles Animation ──────────────────────────────────────────── */
+.nothing-particles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.nothing-particle {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(var(--nothing-glow-rgb), 0.15);
+  animation: particle-drift linear infinite;
+}
+
+.nothing-particle:nth-child(1) { left: 10%; top: 20%; animation-duration: 12s; animation-delay: 0s; }
+.nothing-particle:nth-child(2) { left: 30%; top: 60%; animation-duration: 15s; animation-delay: 2s; }
+.nothing-particle:nth-child(3) { left: 50%; top: 40%; animation-duration: 18s; animation-delay: 4s; }
+.nothing-particle:nth-child(4) { left: 70%; top: 80%; animation-duration: 14s; animation-delay: 1s; }
+.nothing-particle:nth-child(5) { left: 85%; top: 30%; animation-duration: 16s; animation-delay: 3s; }
+.nothing-particle:nth-child(6) { left: 20%; top: 90%; animation-duration: 20s; animation-delay: 5s; }
+.nothing-particle:nth-child(7) { left: 60%; top: 10%; animation-duration: 13s; animation-delay: 6s; }
+.nothing-particle:nth-child(8) { left: 90%; top: 55%; animation-duration: 17s; animation-delay: 2s; }
+
+@keyframes particle-drift {
+  0% { transform: translate(0, 0) scale(1); opacity: 0; }
+  10% { opacity: 0.6; }
+  50% { transform: translate(-20px, -40px) scale(1.5); opacity: 0.3; }
+  90% { opacity: 0.1; }
+  100% { transform: translate(-40px, -80px) scale(0.5); opacity: 0; }
+}
+
+/* ─── Glowing Phone Outline (decorative) ─────────────────────────────────── */
+.nothing-phone-glow {
+  position: fixed;
+  right: 40px;
+  bottom: 40px;
+  width: 120px;
+  height: 240px;
+  border: 1px solid rgba(var(--nothing-glow-rgb), 0.1);
+  border-radius: 16px;
+  pointer-events: none;
+  z-index: 0;
+  animation: phone-glow 6s ease-in-out infinite;
+}
+
+.nothing-phone-glow::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(var(--nothing-glow-rgb), 0.15);
+}
+
+/* Camera dots */
+.nothing-phone-glow::after {
+  content: '● ●';
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 6px;
+  letter-spacing: 8px;
+  color: rgba(var(--nothing-glow-rgb), 0.2);
+  text-shadow: 0 0 8px rgba(var(--nothing-glow-rgb), 0.3);
+}
+
+/* Inner glyph strips */
+.nothing-phone-glow .glyph-strip-1,
+.nothing-phone-glow .glyph-strip-2,
+.nothing-phone-glow .glyph-strip-3 {
+  position: absolute;
+  background: rgba(var(--nothing-glow-rgb), 0.06);
+  border-radius: 2px;
+}
+
+.nothing-phone-glow .glyph-strip-1 {
+  width: 60px;
+  height: 2px;
+  top: 45px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: strip-glow 3s ease-in-out infinite;
+}
+
+.nothing-phone-glow .glyph-strip-2 {
+  width: 80px;
+  height: 2px;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: strip-glow 3s ease-in-out infinite 1s;
+}
+
+.nothing-phone-glow .glyph-strip-3 {
+  width: 40px;
+  height: 2px;
+  top: 155px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: strip-glow 3s ease-in-out infinite 2s;
+}
+
+@keyframes strip-glow {
+  0%, 100% { 
+    background: rgba(var(--nothing-glow-rgb), 0.06);
+    box-shadow: none;
+  }
+  50% { 
+    background: rgba(var(--nothing-glow-rgb), 0.25);
+    box-shadow: 0 0 12px rgba(var(--nothing-glow-rgb), 0.2);
+  }
+}
+
+@keyframes phone-glow {
+  0%, 100% { 
+    border-color: rgba(var(--nothing-glow-rgb), 0.06);
+    box-shadow: 0 0 0 rgba(var(--nothing-glow-rgb), 0);
+  }
+  50% { 
+    border-color: rgba(var(--nothing-glow-rgb), 0.15);
+    box-shadow: 0 0 40px rgba(var(--nothing-glow-rgb), 0.05), inset 0 0 30px rgba(var(--nothing-glow-rgb), 0.02);
+  }
+}
+
+/* ─── Buttons in Nothing theme ───────────────────────────────────────────── */
+.rss-container.theme-nothing .btn {
+  border-radius: 0 !important;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+}
+
+.rss-container.theme-nothing .input {
+  border-radius: 0 !important;
+}

@@ -1,0 +1,318 @@
+{
+  "calendarSettings": {
+    "country": "TR",
+    "religion": "islam",
+    "calendarificKey": "sJTbJHxSbeBeM5qg3trIhzpxAoYRTWwq"
+  },
+  "appSettings": {
+    "language": "tr"
+  },
+  "userData": {
+    "berry": {
+      "todos": [],
+      "schedule": {},
+      "notes": []
+    }
+  },
+  "files": [
+    {
+      "id": "ee4b76d6-26e5-4e01-96f0-d7f4df6e5dbe",
+      "name": "README-BENÄ° OKU.txt",
+      "original_name": "README-BENÄ° OKU.txt",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/README-BENİ OKU.txt",
+      "size": 11422,
+      "mimetype": "text/plain",
+      "path": "goodbyedpi-0.2.3rc3-turkey/README-BENİ OKU.txt",
+      "created_at": "2026-04-28T15:18:02.124Z",
+      "is_deleted": false
+    },
+    {
+      "id": "391ec41a-9993-4cf4-8311-f8a92bf8448d",
+      "name": "service_install_dnsredir_turkey.cmd",
+      "original_name": "service_install_dnsredir_turkey.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey.cmd",
+      "size": 804,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey.cmd",
+      "created_at": "2026-04-28T15:18:02.130Z",
+      "is_deleted": false
+    },
+    {
+      "id": "533e872c-ea95-41d1-a904-178390873d04",
+      "name": "service_install_dnsredir_turkey_alternative2_superonline.cmd",
+      "original_name": "service_install_dnsredir_turkey_alternative2_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative2_superonline.cmd",
+      "size": 801,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative2_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.136Z",
+      "is_deleted": false
+    },
+    {
+      "id": "0d3f4d00-f423-47bf-ad53-aa1f92a13f9e",
+      "name": "service_install_dnsredir_turkey_alternative3_superonline.cmd",
+      "original_name": "service_install_dnsredir_turkey_alternative3_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative3_superonline.cmd",
+      "size": 749,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative3_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.139Z",
+      "is_deleted": false
+    },
+    {
+      "id": "708775f9-2a78-4dec-b155-3e6179715943",
+      "name": "service_install_dnsredir_turkey_alternative4_superonline.cmd",
+      "original_name": "service_install_dnsredir_turkey_alternative4_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative4_superonline.cmd",
+      "size": 740,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative4_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.143Z",
+      "is_deleted": false
+    },
+    {
+      "id": "2ac8676a-8770-4e96-9d0f-2f32694aac0a",
+      "name": "service_install_dnsredir_turkey_alternative5_superonline.cmd",
+      "original_name": "service_install_dnsredir_turkey_alternative5_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative5_superonline.cmd",
+      "size": 740,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative5_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.146Z",
+      "is_deleted": false
+    },
+    {
+      "id": "cf25bf1d-1424-4d24-9841-0d3a0dcd72d6",
+      "name": "service_install_dnsredir_turkey_alternative6_superonline.cmd",
+      "original_name": "service_install_dnsredir_turkey_alternative6_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative6_superonline.cmd",
+      "size": 653,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative6_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.150Z",
+      "is_deleted": false
+    },
+    {
+      "id": "ba443965-4784-40fd-b04b-e7386ed7d0c1",
+      "name": "service_install_dnsredir_turkey_alternative_superonline.cmd",
+      "original_name": "service_install_dnsredir_turkey_alternative_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative_superonline.cmd",
+      "size": 808,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.154Z",
+      "is_deleted": false
+    },
+    {
+      "id": "65fb5b08-35b8-40e3-b786-cf19e3061c83",
+      "name": "service_remove.cmd",
+      "original_name": "service_remove.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/service_remove.cmd",
+      "size": 355,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/service_remove.cmd",
+      "created_at": "2026-04-28T15:18:02.157Z",
+      "is_deleted": false
+    },
+    {
+      "id": "e3f17c72-d9c8-4138-89ad-186b9e0e2628",
+      "name": "turkey_dnsredir.cmd",
+      "original_name": "turkey_dnsredir.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir.cmd",
+      "size": 303,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir.cmd",
+      "created_at": "2026-04-28T15:18:02.161Z",
+      "is_deleted": false
+    },
+    {
+      "id": "831fe3d3-ddeb-4afe-a77b-2e164139089a",
+      "name": "turkey_dnsredir_alternative2_superonline.cmd",
+      "original_name": "turkey_dnsredir_alternative2_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative2_superonline.cmd",
+      "size": 204,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative2_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.164Z",
+      "is_deleted": false
+    },
+    {
+      "id": "84465278-2046-4144-aa27-971edffa5584",
+      "name": "turkey_dnsredir_alternative3_superonline.cmd",
+      "original_name": "turkey_dnsredir_alternative3_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative3_superonline.cmd",
+      "size": 300,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative3_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.168Z",
+      "is_deleted": false
+    },
+    {
+      "id": "9e1546eb-8d9b-431c-8bcb-4d5239714684",
+      "name": "turkey_dnsredir_alternative4_superonline.cmd",
+      "original_name": "turkey_dnsredir_alternative4_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative4_superonline.cmd",
+      "size": 302,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative4_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.172Z",
+      "is_deleted": false
+    },
+    {
+      "id": "a86ba756-c937-408e-b1ea-f3ce5f869d8f",
+      "name": "turkey_dnsredir_alternative5_superonline.cmd",
+      "original_name": "turkey_dnsredir_alternative5_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative5_superonline.cmd",
+      "size": 302,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative5_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.175Z",
+      "is_deleted": false
+    },
+    {
+      "id": "dd075a6f-304f-4d5f-8f6e-2e2adb829104",
+      "name": "turkey_dnsredir_alternative6_superonline.cmd",
+      "original_name": "turkey_dnsredir_alternative6_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative6_superonline.cmd",
+      "size": 215,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative6_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.179Z",
+      "is_deleted": false
+    },
+    {
+      "id": "f3a14ba0-a11a-4232-9a04-120fd02755e6",
+      "name": "turkey_dnsredir_alternative_superonline.cmd",
+      "original_name": "turkey_dnsredir_alternative_superonline.cmd",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative_superonline.cmd",
+      "size": 213,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/turkey_dnsredir_alternative_superonline.cmd",
+      "created_at": "2026-04-28T15:18:02.182Z",
+      "is_deleted": false
+    },
+    {
+      "id": "694fbdfb-b65f-4243-b8e1-c86d62029fd0",
+      "name": "goodbyedpi.exe",
+      "original_name": "goodbyedpi.exe",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86_64/goodbyedpi.exe",
+      "size": 101888,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86_64/goodbyedpi.exe",
+      "created_at": "2026-04-28T15:18:02.186Z",
+      "is_deleted": false
+    },
+    {
+      "id": "c3a0a3f5-a308-48e2-a17d-90b338ea9c40",
+      "name": "WinDivert.dll",
+      "original_name": "WinDivert.dll",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86_64/WinDivert.dll",
+      "size": 47104,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86_64/WinDivert.dll",
+      "created_at": "2026-04-28T15:18:02.190Z",
+      "is_deleted": false
+    },
+    {
+      "id": "188dadc3-345e-4a0f-a639-4e90041473b7",
+      "name": "WinDivert64.sys",
+      "original_name": "WinDivert64.sys",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86_64/WinDivert64.sys",
+      "size": 92120,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86_64/WinDivert64.sys",
+      "created_at": "2026-04-28T15:18:02.195Z",
+      "is_deleted": false
+    },
+    {
+      "id": "e5a77d9f-722b-46e5-8737-10173c8adb71",
+      "name": "goodbyedpi.exe",
+      "original_name": "goodbyedpi.exe",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86/goodbyedpi.exe",
+      "size": 100864,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86/goodbyedpi.exe",
+      "created_at": "2026-04-28T15:18:02.199Z",
+      "is_deleted": false
+    },
+    {
+      "id": "1b3ddf9f-ac40-466d-a553-c6f5f66acdd6",
+      "name": "WinDivert.dll",
+      "original_name": "WinDivert.dll",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86/WinDivert.dll",
+      "size": 43008,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86/WinDivert.dll",
+      "created_at": "2026-04-28T15:18:02.204Z",
+      "is_deleted": false
+    },
+    {
+      "id": "58769ef8-33eb-48a5-ac17-00356aebf2cb",
+      "name": "WinDivert32.sys",
+      "original_name": "WinDivert32.sys",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86/WinDivert32.sys",
+      "size": 77784,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86/WinDivert32.sys",
+      "created_at": "2026-04-28T15:18:02.208Z",
+      "is_deleted": false
+    },
+    {
+      "id": "9b679655-e2fe-4de7-ba3a-6c84a2bbba99",
+      "name": "WinDivert64.sys",
+      "original_name": "WinDivert64.sys",
+      "relative_path": "goodbyedpi-0.2.3rc3-turkey/x86/WinDivert64.sys",
+      "size": 92120,
+      "mimetype": "application/octet-stream",
+      "path": "goodbyedpi-0.2.3rc3-turkey/x86/WinDivert64.sys",
+      "created_at": "2026-04-28T15:18:02.212Z",
+      "is_deleted": false
+    }
+  ],
+  "shares": [
+    {
+      "id": "e40c8ae6-2799-4241-a46c-8566e43318db",
+      "file_id": "3943959d-7259-4008-b4da-2c73c0176783",
+      "token": "eec7a591",
+      "created_at": "2026-04-28T14:48:11.602Z"
+    },
+    {
+      "id": "7ba857cf-9e96-4595-8017-e293b7e0640e",
+      "file_id": "e5a77d9f-722b-46e5-8737-10173c8adb71",
+      "token": "f35e39f2",
+      "created_at": "2026-04-28T15:19:28.225Z"
+    },
+    {
+      "token": "37e4f428",
+      "filePath": "goodbyedpi-0.2.3rc3-turkey/README-BENİ OKU.txt",
+      "created_at": "2026-04-28T15:37:22.417Z"
+    },
+    {
+      "token": "e8bfbf6c",
+      "filePath": "goodbyedpi-0.2.3rc3-turkey/service_install_dnsredir_turkey_alternative5_superonline.cmd",
+      "created_at": "2026-04-28T17:02:21.273Z"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "ef999a77-1c8a-4e04-afcb-d7d2f10e5790",
+      "name": "hasan",
+      "info": "788310",
+      "created_at": "2026-04-28T15:59:22.407Z"
+    }
+  ],
+  "events": [],
+  "dav_credentials": {
+    "username": "hasan",
+    "password": "788310"
+  },
+  "users": [
+    {
+      "id": "0b0ce8e9-7c22-4a8b-810b-fa990e6180fb",
+      "username": "berry",
+      "password": "pi",
+      "role": "admin",
+      "quota": 1073741824
+    }
+  ]
+}
